@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+li {
+    list-style: none;
+
+}
+
+a {
+    text-decoration: none;
+}
+
+.foto,.foto1 {
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid rgb(0, 255, 0);
+}
+
+input,
+button {
+    border: none;
+    outline: none;
+}
+
+.wrap,.wrap1 {
+    background-color: rgb(5, 9, 77);
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px 0;
+    height: 400px;
+    width: 225px;
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.top,.top1 {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    color: white;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid white;
+}
+
+.line,.line1 {
+    height: 2px;
+    width: 100%;
+    background-color: white;
+}
+
+.next,.next1 {
+    color: white;
+    animation: logo 2s linear infinite;
+}
+
+@keyframes logo {
+    0% {
+        transform: rotate(50%);
+    }
+
+    50% {
+        transform: rotate(100deg);
+    }
+}
+
+.bottom,.bottom1 {
+    border-top: 2px solid white;
+    padding-top: 10px;
+}
+
+.inp,.inp1 {
+    width: 150px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgb(0, 38, 255);
+    color: white;
+    font-family: arial;
+}
+
+.send,.send1 {
+    padding: 5px;
+    border-radius: 10px;
+    font-size: 13px;
+    background-color: rgb(0, 38, 255);
+    color: white;
+    font-family: arial;
+}
