@@ -20,7 +20,7 @@ a {
     text-decoration: none;
 }
 
-.foto,.foto1 {
+.foto {
     width: 40px;
     border-radius: 50%;
     border: 2px solid rgb(0, 255, 0);
@@ -32,7 +32,7 @@ button {
     outline: none;
 }
 
-.wrap,.wrap1 {
+.wrap {
     background-color: rgb(5, 9, 77);
     border-radius: 20px;
     display: flex;
@@ -46,7 +46,7 @@ button {
     margin: 0 auto;
 }
 
-.top,.top1 {
+.top {
     display: flex;
     align-items: center;
     justify-content: start;
@@ -56,7 +56,7 @@ button {
     border-bottom: 2px solid white;
 }
 
-.line,.line1 {
+.line {
     height: 2px;
     width: 100%;
     background-color: white;
@@ -77,12 +77,55 @@ button {
     }
 }
 
-.bottom,.bottom1 {
+.bottom {
     border-top: 2px solid white;
     padding-top: 10px;
 }
 
-.inp,.inp1 {
+.message {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: start;
+    margin-left: 120px;
+}
+
+.message.active {
+    color: rgb(34, 0, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: end;
+    margin-right: 250px;
+    
+}
+
+.nxt.active {
+    display: none;
+
+}
+
+.pxt {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.nxt {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.pxt.active {
+    display: none;
+
+}
+
+.inp {
     width: 150px;
     padding: 5px;
     border-radius: 10px;
@@ -91,7 +134,7 @@ button {
     font-family: arial;
 }
 
-.send,.send1 {
+.send {
     padding: 5px;
     border-radius: 10px;
     font-size: 13px;
